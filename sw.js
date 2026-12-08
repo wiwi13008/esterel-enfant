@@ -1,5 +1,5 @@
 /* Service worker : le jeu marche même sans réseau */
-const CACHE = 'esterel-274f23402e100dfd91c02df9';
+const CACHE = 'esterel-3bb2c0fa72cd65e32ffed15f';
 const FILES = [
   "README.md",
   "config.js",
