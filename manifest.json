@@ -1,0 +1,36 @@
+{
+  "name": "Golf de l'Estérel – Avec le capitaine Pucci",
+  "short_name": "Estérel – Pucci",
+  "description": "Les trous 1 à 3 du Golf de l'Estérel, accompagné par le capitaine Roger Pucci. Un jeu pour les enfants.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "portrait",
+  "background_color": "#6C9440",
+  "theme_color": "#1F6B3F",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
